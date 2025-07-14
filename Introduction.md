@@ -13,7 +13,7 @@ Links you will likely be re-visiting these links multiple times during your deve
 
 ### Setting Up 
 Copying the steps from Readme.md will not allow to edit the package directly. To work on the package, you first need to clone from the github repository by running:
-> git clone https://github.com/UM-Applied-Algorithms-Lab/CCCN_CFN_Tools
+> git clone https://github.com/UM-Applied-Algorithms-Lab/CCCN_CFN_Tools <br>
 This will create a local version of your package. The _Helpful Sources_ section has some tutorials on git, so it is recommended to watch those before making changes to the package, as this wiki will not cover that topic. Then, _you will need to open a new R console_. This can be done with the command 
 `R` in your terminal
 Or, if you have _R Studio_, the console there is an R console by default. This console will allow you to run R commands and functions included in the package. Now, in the R console, change your working directory (It must be in the CCCN_CFN_Tools directory) and install the package devtools, which is required to document the package:
