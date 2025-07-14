@@ -34,7 +34,7 @@ Some important things to note when starting out. First, the package is structure
 <br>
 
 All example data starts with "ex." Everything else is a function. You can view any of these by running the view command in your R console, such as:
-> View(ex.ptmtable) 
+> View(ex.ptmtable) <br>
 <br>
 
 Good luck!
