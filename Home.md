@@ -11,7 +11,7 @@ Links you will likely be re-visiting these links multiple times during your deve
 * [Howard](https://media.discordapp.net/attachments/1286468458829053993/1394369586299932732/IMG_7013.jpg?ex=68768f5f&is=68753ddf&hm=fb2a2891f8060f724849182e3fa6840dfd4d6b9f42d8dd62087dbf9c808f0f2c&=&format=webp&width=1053&height=790): For moral support.
 <br>
 
-### Setting Up 
+### Getting Ready
 Copying the steps from Readme.md will not allow to edit the package directly. To work on the package, you first need to clone from the github repository by running:
 > git clone https://github.com/UM-Applied-Algorithms-Lab/CCCN_CFN_Tools <br>
 
