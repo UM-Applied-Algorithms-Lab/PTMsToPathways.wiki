@@ -17,10 +17,10 @@ To work on the package, you first need to clone from the github repository by ru
 This will create a local version of your package. The _Helpful Sources_ section has some tutorials on git, so it is recommended to watch those before making changes to the package, as this wiki will not cover that topic. Then, _you will need to open a new R console_. This can be done with the command 
 `R` in your terminal
 Or, if you have _R Studio_, the console there is an R console by default. This console will allow you to run R commands and functions included in the package. Now, in the R console, run:
-`setwd("CCCN_CFN_Tools")
-install.packages("devtools")
-devtools::document()
-`
+> setwd("CCCN_CFN_Tools")
+> install.packages("devtools")
+> devtools::document()
+
 
 ### Understanding PTMs2Pathways
 Some important things to note when starting out. First, the package is structured by segmenting related parts into steps (1 step per file), such as Step 1: Make Cluster Lists, Step 2: Make Correlation Network, etc. We generally choose to separate after we create data that may be helpful for a biologist to analyze, i.e. after the Correlation Network because a biologist may want to view that data. The package contains examples of all this data along with some intermediate steps. This can be viewed as long as the package is installed with View(ex.variablename) 
