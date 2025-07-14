@@ -1,6 +1,8 @@
 ### Welcome to the CCCN_CFN_Tools wiki!
+<br>
 
 This wiki is meant to be the first step for anyone who intends to develop the CCCN_CFN_Tools R package, especially if they have minimal (or no) understanding of the R programming language and/or is not a dedicated biologist. As such, this wiki aims to provide a detailed explanation for both the biological processes this package works with and the corresponding technical processes we currently take (as of 2025) to obtain the desired data. Note that this is mainly written with Applied Algorithms employees in mind, so some information (such as suggested git and coding practices) may not be helpful for solo developers.  
+<br>
 
 ### Helpful Sources
 Links you will likely be re-visiting these links multiple times during your development process as they contain extremely useful information for understanding elements of this project.
@@ -9,6 +11,7 @@ Links you will likely be re-visiting these links multiple times during your deve
 * [Hellgate](https://github.com/UM-Applied-Algorithms-Lab/Institutional-Memory/wiki/Hellgate-Cluster): May also be helpful for you, please ask your employer for more information.
 * [R Textbook](https://r-pkgs.org): Good if you're new to R. We've taken a few things from this textbook, such creating a website and package.
 * [Howard](https://media.discordapp.net/attachments/1286468458829053993/1394369586299932732/IMG_7013.jpg?ex=68768f5f&is=68753ddf&hm=fb2a2891f8060f724849182e3fa6840dfd4d6b9f42d8dd62087dbf9c808f0f2c&=&format=webp&width=1053&height=790): For moral support.
+<br>
 
 ### Cloning and Packaging
 To work on the package, you first need to clone from the github repository by running:
@@ -17,10 +20,10 @@ To work on the package, you first need to clone from the github repository by ru
 This will create a local version of your package. The _Helpful Sources_ section has some tutorials on git, so it is recommended to watch those before making changes to the package, as this wiki will not cover that topic. Then, _you will need to open a new R console_. This can be done with the command 
 `R` in your terminal
 Or, if you have _R Studio_, the console there is an R console by default. This console will allow you to run R commands and functions included in the package. Now, in the R console, run:
-> setwd("CCCN_CFN_Tools")
-> install.packages("devtools")
-> devtools::document()
-
+> setwd("CCCN_CFN_Tools") <br>
+> install.packages("devtools") <br>
+> devtools::document() <br>
+<br>
 
 ### Understanding PTMs2Pathways
 Some important things to note when starting out. First, the package is structured by segmenting related parts into steps (1 step per file), such as Step 1: Make Cluster Lists, Step 2: Make Correlation Network, etc. We generally choose to separate after we create data that may be helpful for a biologist to analyze, i.e. after the Correlation Network because a biologist may want to view that data. The package contains examples of all this data along with some intermediate steps. This can be viewed as long as the package is installed with View(ex.variablename) 
