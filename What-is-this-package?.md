@@ -16,6 +16,6 @@ The first 3 pathways in _ex.pathways.list_ (1657 total pathways). Pathways are, 
 <br>
 
 ### The Goal
-We analyze `PTM -> Protein -> Pathway` in that order. This project was created to help study how the terms defined above interact with eachother. That is to say, we make observations about PTMs, then use those to make observations about their respective proteins, then use those observations to make observations about their respective pathways. Our analysis majorly consists of comparing two data structures and seeing what Proteins or PTMs they have in common. This will be elaborated on in their respective chapters, but the key takeaway is that our objective is to gather evidence that there is an interaction between two of the defined terms. <br>
+We analyze `PTM -> Protein -> Pathway` in that order. This project was created to help study how the terms defined above interact with eachother. That is to say, we make observations about PTMs, then use those to make observations about their respective proteins, then use those observations to make observations about their respective pathways. Our analysis majorly consists of comparing two data structures and seeing what Proteins or PTMs they have in common. This will be elaborated on in their respective chapters, but the key takeaway is that our objective is to gather evidence that there is an interaction between two of the defined terms. <br><br>
 This is the end of the introductory material, next, we will dive into how the package actually works. 
 
