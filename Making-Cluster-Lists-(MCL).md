@@ -1,6 +1,7 @@
 ### Overview
 Each page will begin with a section on what files they cover. This wiki will only cover things in the CCCN_CFN_Tools/R folder.
 * MakeClusterList.R
+* Some file that can be interpreted as a data frame. It must have either a column of PTM names or have PTM names as the rownames. 
 <br>
 
 ### Summary
