@@ -1,4 +1,4 @@
-### The Biological Objective
+### The Biological Problem
 Cells are constantly taking in information from other cells. They integrate all of this information into cell signaling networks, which we call _pathways_, which are made up of smaller cell signaling pathways, which we call Genes. These _pathways_ are triggered by post-translational modifications on one protein that causes post-translational modifications on another protein, and so on. A signal can cause a cell to grow, replicate, or undergo apoptosis (planned death). Cancer cells do not respond appropriately to these signals. They continue to grow and replicate – one of the biggest problems of the disease. Understanding how these cells hijack their own cell signaling networks is a major element of understanding cancer, as well as counteract it. 
 <br><br>
 
@@ -15,6 +15,6 @@ One of the 39 clusters (circled) found from SED in _ex.clusters.list_. Clusters 
 The first 3 pathways in _ex.pathways.list_ (1657 total pathways). Pathways are, as explained in the _Home_ portion, a chain reaction of protein interactions. We get all our pathway interactions from a database called _Bioplanet_, which you can read more about in _Making Pathway Crosstalk Network_. In this project, it isn't important in what order they interact, just that they do. Thus, a pathway is stored as a named list, with the name referring to the name of the pathway. 
 <br>
 
-### Interactions
-This project was created to help study how the terms defined above interact with eachother. That is to say, we make observations about PTMs, then use those to make observations about their respective proteins, then use those observations to make observations about their respective pathways. In our package, we analyze PTM -> Protein -> Pathway in this order as well. 
+### The Goal
+We analyze `PTM -> Protein -> Pathway` in that order. This project was created to help study how the terms defined above interact with eachother. That is to say, we make observations about PTMs, then use those to make observations about their respective proteins, then use those observations to make observations about their respective pathways. Our analysis majorly consists of comparing two data structures and seeing what Proteins or PTMs they have in common. This will be elaborated on in their respective chapters, but the key takeaway is that our objective is to gather evidence that there is an interaction between two of the defined terms. 
 
