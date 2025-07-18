@@ -1,5 +1,5 @@
 ### Non-Required Installation
-There are two types of packages we utilize in our code. First are packages that do not need to be installed. Instead, you can run select functions without directly installing the package by writing: <br>
+There are two types of packages we utilize in our code. Packages that do not need to be installed and ones that do. For packages some packages, instead of installing them, you can run select functions without directly installing the package by writing: <br>
 
 > utils::combn <br>
 
@@ -19,4 +19,4 @@ We also make use of [Bioconductor](https://bioconductor.org/about/) packages (ma
 BiocManager::install("name")
 <br>
 
-Note that we still write Bioconductor packages using double colons (_name::fun_) in order to maintain consistency and legibility. 
+Note that we still write Bioconductor packages using double colons (_name::fun_) in order to maintain consistency and legibility. If you add a function from a package, it would be good to do the same practice. 
