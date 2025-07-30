@@ -9,6 +9,7 @@ save("ex.data", ex.data, file = data.rda) <br>
 
 Note that is very important that ALL example data created this way is run with other example data. Additionally, example inputs (like the ptmtable) should be cut to a reasonable size so the function runs fast and the data itself does not take up a large amount of storage. This is important because example data is used for both testing and running function examples (see below). 
 <br>
+<br>
 
 ### Documenting Functions 
 _Most_ of the documentation for functions this packages is updated by programs such as [roxygen2](https://roxygen2.r-lib.org) when `devtools::document()` is ran. This can be edited by changing their "Roxygen Skeletons" (Lines that start with **#'**). These descriptions start with the name of the function OR a very brief line describing what it does. The next lines are a brief description of what it does.
